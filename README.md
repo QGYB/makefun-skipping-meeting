@@ -4,11 +4,11 @@
 [![make.fun rank](https://make.fun/badge/u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334/QGYB/makefun-skipping-meeting/rank.svg)](https://make.fun/bounty/u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334)
 [![make.fun reward](https://make.fun/badge/u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334/QGYB/makefun-skipping-meeting/reward.svg)](https://make.fun/bounty/u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334)
 
-This make.fun entry writes a one-sentence excuse for missing a meeting. A cash machine keeps the sender’s card and picks that moment to ask for a recommendation.
+This make.fun entry writes a one-line excuse for missing a meeting. The sender is stuck in a lift with the repairman, who asks whether the help button works.
 
 ## Why this line works
 
-A swallowed bank card gives the sender a plausible reason to stay put. The survey turns that small emergency into a customer-service joke by asking for a recommendation while the machine still has the card.
+Being stuck in the lift makes the sender’s absence immediate. The repairman’s question about the help button makes it clear they’re both waiting to be rescued.
 
 ## Run it
 
